@@ -1,0 +1,279 @@
+/* ============================ */
+/*        STYLE GENERAL         */
+/* ============================ */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+}
+
+
+/* ============================ */
+/*      BARRE DE NAVIGATION     */
+/* ============================ */
+
+nav {
+    display: flex;
+    background-color: #294765;
+}
+
+/* Apparence des cases du menu */
+
+nav a {
+    flex: 1;
+    padding: 35px 10px;
+    text-align: center;
+    color: white;
+    text-decoration: none;
+    font-size: 21px;
+    border-right: 1px solid white;
+}
+
+/* Retirer la derniere bordure */
+
+nav a:last-child {
+    border-right: none;
+}
+
+/* Couleur au passage de la souris */
+
+nav a:hover {
+    background-color: #416789;
+}
+
+
+/* ============================ */
+/*       CONTENU DES PAGES      */
+/* ============================ */
+
+main {
+    max-width: 1100px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #91c5f5;
+}
+
+.encadre {
+    background-color: #243b53;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+
+/* ============================ */
+/*    AFFICHAGE DES SECTIONS    */
+/* ============================ */
+
+/* Masquer toutes les sections */
+
+.page {
+    display: none;
+}
+
+/* Afficher la section selectionnee */
+
+.page:target {
+    display: block;
+}
+
+/* Afficher l'accueil au demarrage */
+
+body:not(:has(.page:target)) #home {
+    display: block;
+}
+
+
+/* ============================ */
+/*       GESTION DU MENU        */
+/* ============================ */
+
+/* Masquer Home au demarrage */
+
+body:not(:has(.page:target)) nav a[href="#home"] {
+    display: none;
+}
+
+/* Masquer le lien de la section actuelle */
+
+body:has(#home:target) nav a[href="#home"],
+body:has(#cv:target) nav a[href="#cv"],
+body:has(#interests:target) nav a[href="#interests"],
+body:has(#culture:target) nav a[href="#culture"],
+body:has(#town:target) nav a[href="#town"],
+body:has(#iut:target) nav a[href="#iut"] {
+    display: none;
+}
+
+
+/* ============================ */
+/*          DESIGN DU CV        */
+/* ============================ */
+
+/* Conteneur principal du CV */
+
+.cv-container {
+    display: flex;
+    max-width: 1000px;
+    margin: auto;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* Colonne de gauche */
+
+.cv-left {
+    width: 30%;
+    background-color: #604332;
+    color: white;
+    padding: 30px;
+    box-sizing: border-box;
+    overflow-wrap: break-word;
+}
+
+
+/* Colonne de droite */
+
+.cv-right {
+    width: 70%;
+    background-color: #191919;
+    color: white;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+
+/* ============================ */
+/*       PHOTO PERSONNELLE      */
+/* ============================ */
+
+.cv-photo {
+
+    /* Dimensions de la photo */
+
+    width: 180px;
+    height: 180px;
+    max-width: 100%;
+
+    /* Eviter la deformation de la photo */
+
+    object-fit: cover;
+    object-position: center top;
+
+    /* Fond marron */
+
+    background-color: #795640;
+
+    /* Encadrement circulaire dore */
+
+    border: 3px solid #d9b88c;
+    border-radius: 50%;
+    box-sizing: border-box;
+
+    /* Centrer la photo */
+
+    display: block;
+    margin: 0 auto 30px auto;
+}
+
+
+/* Nom et prenom */
+
+.cv-name {
+    font-size: 35px;
+    letter-spacing: 2px;
+}
+
+
+/* Titres de la colonne gauche */
+
+.cv-left h2 {
+    color: #e8cba6;
+    border-bottom: 1px solid #d9b88c;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+
+/* Titres de la colonne droite */
+
+.cv-right h2 {
+    color: #e8cba6;
+    border-bottom: 1px solid #9b7955;
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+
+/* Sous-titres du CV */
+
+.cv-right h3 {
+    color: #d9b88c;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+
+/* Espacement des textes */
+
+.cv-container p {
+    line-height: 1.6;
+}
+
+
+/* Espacement des listes */
+
+.cv-container li {
+    margin-bottom: 8px;
+}
+
+.cv-container ul {
+    padding-left: 20px;
+}
+
+
+/* ============================ */
+/*     DESIGN DES INTERETS      */
+/* ============================ */
+
+/* A completer */
+
+
+/* ============================ */
+/*    DESIGN LIVRES ET FILMS    */
+/* ============================ */
+
+/* A completer */
+
+
+/* ============================ */
+/*       DESIGN DE MA VILLE     */
+/* ============================ */
+
+/* A completer */
+
+
+/* ============================ */
+/*        DESIGN DE MON IUT     */
+/* ============================ */
+
+/* A completer */
+
+
+/* ============================ */
+/*       DESIGN DE L'ACCUEIL    */
+/* ============================ */
+
+/* A completer */
